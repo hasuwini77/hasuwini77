@@ -12,3 +12,5 @@ Frontend dev (React, Next.js, Three.js) building agent tooling for Claude Code �
 - [demo-reel](https://github.com/hasuwini77/demo-reel) — frame-exact 60 fps demo videos of any web app, from a script
 - [fresh-ctx](https://github.com/hasuwini77/fresh-ctx) — automatic context handoff for Claude Code
 - [herdr-spinner](https://github.com/hasuwini77/herdr-spinner) — animated braille spinner for Herdr panes
+
+More for [Herdr](https://herdr.dev), the terminal for coding agents: [herdr-inside](https://github.com/hasuwini77/herdr-inside) (how it works, read from its source) · [worktree-fleet](https://github.com/hasuwini77/worktree-fleet) · [herdr-quest](https://github.com/hasuwini77/herdr-quest) · [herdr-lagom](https://github.com/hasuwini77/herdr-lagom) · [herdr-follow-cwd](https://github.com/hasuwini77/herdr-follow-cwd) · [herdr-tab-git](https://github.com/hasuwini77/herdr-tab-git) · [herdr-demo-kit](https://github.com/hasuwini77/herdr-demo-kit)
